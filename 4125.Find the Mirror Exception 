@@ -1,0 +1,25 @@
+class Solution {
+    public int findMirrorException(int[] nums) {
+        for(int i=0;i<nums.length;i++){
+            int n=nums[i];
+            int rev=0;
+            while(n>0){
+                int digit=n%10;
+                rev=rev*10+digit;
+                n/=10;
+            } 
+            boolean found= false;
+            for(int j=0;j<nums.length;j++){
+                if(nums[j]==rev){
+                    found=true;
+                    break;
+                }
+            }
+            if(found==false){
+              return nums[i];    
+            }
+        
+        }return -1;
+        
+    }
+}
