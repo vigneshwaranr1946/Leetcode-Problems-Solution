@@ -21,10 +21,10 @@ Each solution represents my learning progress and problem-solving practice.
 
 | Difficulty | Solved |
 |---|---:|
-| Easy | 21 |
+| Easy | 28 |
 | Medium | 1 |
 | Hard | 0 |
-| **Total** | **22** |
+| **Total** | **29** |
 
 ## Topics Practiced
 
